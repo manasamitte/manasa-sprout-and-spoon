@@ -1,6 +1,11 @@
 import React from "react";
 import { Link, NavLink } from "react-router-dom";
 import "./Home.css";
+import { GiCakeSlice, GiConvergenceTarget, GiCupcake } from "react-icons/gi";
+import { LuBadgeCheck, LuGift, LuHeartHandshake, LuPackageCheck, LuShoppingBasket, LuSprout } from "react-icons/lu";
+import { FaLeaf } from "react-icons/fa";
+import { FaHandshakeSimple } from "react-icons/fa6";
+
 
 function Home() {
   return (
@@ -85,7 +90,7 @@ function Home() {
         </div>
 
         <Link to="/refreshments" className="home-refreshment-link">
-          <span className="home-refreshment-icon" aria-hidden="true">🍰</span>
+          <span className="home-refreshment-icon" aria-hidden="true"><GiCupcake /></span>
           <span><small>IN THE MOOD FOR A TREAT?</small><b>Explore desserts &amp; refreshing drinks</b></span>
           <span className="home-refreshment-arrow">→</span>
         </Link>
@@ -99,17 +104,17 @@ function Home() {
         </div>
         <div className="home-feature-grid">
           <article className="home-feature-card">
-            <div className="home-feature-icon green" aria-hidden="true">🥬</div><span className="home-feature-number">01</span>
+            <div className="home-feature-icon green" aria-hidden="true"><FaLeaf /></div><span className="home-feature-number">01</span>
             <h3>Picked with care</h3>
             <p>We look for fresh produce and quality ingredients, so your everyday meals start with better choices.</p>
           </article>
           <article className="home-feature-card">
-            <div className="home-feature-icon orange" aria-hidden="true">💚</div><span className="home-feature-number">02</span>
+            <div className="home-feature-icon orange" aria-hidden="true"><FaHandshakeSimple /></div><span className="home-feature-number">02</span>
             <h3>Handled thoughtfully</h3>
             <p>Your order is packed with care to help protect its quality on the journey to your home.</p>
           </article>
           <article className="home-feature-card">
-            <div className="home-feature-icon yellow" aria-hidden="true">🛒</div><span className="home-feature-number">03</span>
+            <div className="home-feature-icon yellow" aria-hidden="true"><LuPackageCheck /></div><span className="home-feature-number">03</span>
             <h3>Made for real life</h3>
             <p>Find fresh picks and kitchen essentials in one convenient place, for weekdays and weekends.</p>
           </article>
@@ -117,7 +122,7 @@ function Home() {
       </section>
 
       <section className="home-offer" id="offer">
-        <div className="home-offer-mark" aria-hidden="true">✨</div>
+        <div className="home-offer-mark" aria-hidden="true"><LuGift /></div>
         <div>
           <p className="home-offer-kicker">A LITTLE TREAT FROM US</p>
           <h2>Your first basket just got better.</h2>

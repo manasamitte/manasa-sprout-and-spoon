@@ -1,5 +1,11 @@
 import React from "react";
 import "./AboutUs.css";
+import { LuAward, LuBadgeCheck, LuCalendar, LuCalendarCheck, LuHand, LuHandHeart, LuMapPin, LuMapPinned, LuPhoneCall, LuShieldCheck } from "react-icons/lu";
+import { FaMedal, FaPhone, FaSeedling } from "react-icons/fa";
+import { FaLocationDot } from "react-icons/fa6";
+import { HiLocationMarker, HiPhone, HiPhoneMissedCall } from "react-icons/hi";
+import { PiMapPinAreaFill } from "react-icons/pi";
+import { MdCall, MdMarkEmailRead } from "react-icons/md";
 
 const socialLinks = [
   {
@@ -85,7 +91,7 @@ function AboutUs() {
 
       <section className="about-values">
         <article className="about-value-card">
-          <span className="about-value-icon">🥬</span>
+          <span className="about-value-icon"><LuAward /></span>
           <h3>Quality comes first</h3>
           <p>
             We focus on selecting fresh-looking produce and quality food
@@ -94,7 +100,7 @@ function AboutUs() {
         </article>
 
         <article className="about-value-card">
-          <span className="about-value-icon orange">📦</span>
+          <span className="about-value-icon orange"><LuHandHeart /></span>
           <h3>Handled with care</h3>
           <p>
             We take care when preparing and packing orders, so your groceries
@@ -103,7 +109,7 @@ function AboutUs() {
         </article>
 
         <article className="about-value-card">
-          <span className="about-value-icon yellow">🛒</span>
+          <span className="about-value-icon yellow"><LuCalendarCheck /></span>
           <h3>Made for your routine</h3>
           <p>
             Shop on your schedule and find the ingredients you need for
@@ -142,7 +148,7 @@ function AboutUs() {
 
         <div className="about-contact-card">
           <div className="about-contact-item">
-            <span className="about-contact-icon location-icon" aria-hidden="true">📍</span>
+            <span className="about-contact-icon location-icon" aria-hidden="true"><PiMapPinAreaFill /></span>
             <div>
               <h3>Visit us</h3>
               <p>
@@ -154,7 +160,7 @@ function AboutUs() {
           </div>
 
           <div className="about-contact-item">
-            <span className="about-contact-icon phone-icon" aria-hidden="true">📞</span>
+            <span className="about-contact-icon phone-icon" aria-hidden="true"><HiPhone /></span>
             <div>
               <h3>Call us</h3>
               <a href="tel:+910000000000">+91 00000 00000</a>
@@ -163,7 +169,7 @@ function AboutUs() {
           </div>
 
           <div className="about-contact-item">
-            <span className="about-contact-icon email-icon" aria-hidden="true">✉️</span>
+            <span className="about-contact-icon email-icon" aria-hidden="true"><MdMarkEmailRead /></span>
             <div>
               <h3>Email us</h3>
               <a href="mailto:hello@sproutandspoon.example">
@@ -176,7 +182,7 @@ function AboutUs() {
       </section>
 
       <footer className="about-footer">
-        <span className="about-footer-mark">✨</span>
+        <span className="about-footer-mark"><FaSeedling /></span>
         <p>Sprout &amp; Spoon</p>
         <span>Good food, grown with care.</span>
       </footer>
