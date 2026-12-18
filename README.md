@@ -17,3 +17,4 @@ If you are developing a production application, we recommend using TypeScript wi
 # react-food-app
 # react-food-app
 # react-food-app-sprout-and-spoon
+# sprout-and-spoon
