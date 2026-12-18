@@ -119,7 +119,7 @@ function Cart() {
       <div className="cart-payment-section">
 
         <QRCode
-          value={`upi://pay?pa=xxx&pn=xxx&am=${totalAmount.toFixed(2)}&cu=INR`}
+          value={`upi://pay?pa=9912816705@axl&pn=ManasaMitte&am=${totalAmount.toFixed(2)}&cu=INR`}
         />
 
         <h4>Scan UPI QR to Pay ₹{totalAmount.toFixed(2)}</h4>
