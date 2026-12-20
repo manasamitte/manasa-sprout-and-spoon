@@ -152,7 +152,7 @@ function AboutUs() {
             <div>
               <h3>Visit us</h3>
               <p>
-                Sample address: Road No. 36, Jubilee Hills,
+                Somajiguda, Rajbhavan Road
                 <br />
                 Hyderabad, Telangana, India
               </p>
@@ -163,8 +163,7 @@ function AboutUs() {
             <span className="about-contact-icon phone-icon" aria-hidden="true"><HiPhone /></span>
             <div>
               <h3>Call us</h3>
-              <a href="tel:+910000000000">+91 00000 00000</a>
-              <small>Replace with your business phone number</small>
+              <a href="tel:+910000000000">+91 99999 00000</a>
             </div>
           </div>
 
@@ -173,9 +172,9 @@ function AboutUs() {
             <div>
               <h3>Email us</h3>
               <a href="mailto:hello@sproutandspoon.example">
-                hello@sproutandspoon.example
+                sproutandspoon@gmail.com
               </a>
-              <small>Replace with your business email address</small>
+              
             </div>
           </div>
         </div>

@@ -114,14 +114,7 @@ let dispatch = useDispatch();
           ))}
         </div>
 
-        <div className="refresh-section-title drinks-title" id="drinks">
-          <div>
-            <span>02</span>
-            <h3>Drinks</h3>
-            <p>Pour yourself a happy moment.</p>
-          </div>
-          <span className="refresh-section-count">30 items</span>
-        </div>
+        
         <div className="refresh-grid">
           {drinks.map((product, index) => (
             <ProductCard key={product.name} product={product} />
@@ -129,11 +122,7 @@ let dispatch = useDispatch();
         </div>
       </section>
 
-      <footer className="refresh-footer">
-        <span>✳</span>
-        <b>Make room for a little delicious.</b>
-        <span>Good things are just a bite or sip away.</span>
-      </footer>
+
     </main>
   );
 }
