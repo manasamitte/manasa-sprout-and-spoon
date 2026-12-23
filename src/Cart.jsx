@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import "./Cart.css";
 import { useDispatch, useSelector } from "react-redux";
 import {
@@ -11,6 +11,7 @@ import { toast, ToastContainer } from "react-toastify";
 import QRCode from "react-qr-code";
 import { FaShoppingCart } from "react-icons/fa";
 import { LuShoppingCart } from "react-icons/lu";
+import emailjs from "@emailjs/browser";
 
 function Cart() {
   let dispatch = useDispatch();
@@ -20,6 +21,35 @@ function Cart() {
     (total, item) => total + item.price * item.quantity,
     0
   );
+
+  const [customerEmail, setCustomerEmail] = useState("");
+
+  const templateParams = {
+    order_id: "ORDER123",
+    orders: cartItems.map((item) => ({
+      name: item.name,
+      price: (item.price * item.quantity).toFixed(2),
+      units: item.quantity,
+    })),
+    cost: {
+      shipping: 50,
+      tax: 100,
+      total: totalAmount.toFixed(2),
+    },
+    email: customerEmail,
+  };
+
+  let handleCheckout = () => {
+    emailjs
+      .send(
+        "service_uixd6y9",
+        "template_qin9rhg",
+        templateParams,
+        "fPilf-IxsftpSDNWV",
+      )
+      .then(() => {alert("✅ Email sent successfully");})
+     .catch((error) => {alert("❌ Email sending failed:", error);});
+  };
 
   return (
     <div className="cart-page">
@@ -122,6 +152,19 @@ function Cart() {
 
         <h4>Scan UPI QR to Pay ₹{totalAmount.toFixed(2)}</h4>
       </div>
+
+      <div>
+        <label> 📧 Enter your Gmail to receive order confirmation </label>
+        <input
+          type="email"
+          value={customerEmail}
+          onChange={(e) => setCustomerEmail(e.target.value)}
+          placeholder="you@example.com"
+        />
+      </div>
+
+      <button onClick={handleCheckout}>✅ Checkout & Send Email</button>
+
     </div>
   );
 }

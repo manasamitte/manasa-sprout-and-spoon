@@ -1,0 +1,141 @@
+* {
+  box-sizing: border-box;
+}
+
+.signin-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #dce8df, #f5f1e8, #c8d9ce);
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.signin-form {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 32px;
+  background: #fffdf8;
+  border: 1px solid #d8dfd5;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(30, 65, 48, 0.15);
+}
+
+.signin-form h1 {
+  margin: 0 0 8px;
+  color: #174734;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.signin-form .subtitle {
+  margin: 0 0 28px;
+  color: #657568;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.signin-form input {
+  display: block;
+  width: 100%;
+  height: 50px;
+  margin-bottom: 18px;
+  padding: 0 16px;
+  border: 1px solid #cbd5c9;
+  border-radius: 9px;
+  background: #f7f8f2;
+  color: #243c30;
+  font: inherit;
+  font-size: 15px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.signin-form input::placeholder {
+  color: #778578;
+}
+
+.signin-form input:focus {
+  outline: none;
+  border-color: #28734d;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(40, 115, 77, 0.12);
+}
+
+.signin-form button {
+  width: 100%;
+  height: 50px;
+  margin-top: 6px;
+  border: none;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #236344, #174734);
+  color: #ffffff;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 14px rgba(23, 71, 52, 0.22);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.signin-form button:hover {
+  background: linear-gradient(135deg, #28734d, #1b523a);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(23, 71, 52, 0.3);
+}
+
+.signin-form button:active {
+  transform: translateY(0);
+}
+
+.signin-form .signup-text {
+  margin: 24px 0 0;
+  color: #657568;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signin-form a {
+  color: #236344;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signin-form a:hover {
+  color: #174734;
+  text-decoration: underline;
+}
+
+.signin-form a:focus-visible,
+.signin-form button:focus-visible {
+  outline: 3px solid #43875e;
+  outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+  .signin-container {
+    padding: 16px;
+  }
+
+  .signin-form {
+    padding: 30px 22px;
+    border-radius: 14px;
+  }
+
+  .signin-form h1 {
+    font-size: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signin-form input,
+  .signin-form button {
+    transition: none;
+  }
+
+  .signin-form button:hover {
+    transform: none;
+  }
+}
