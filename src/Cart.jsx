@@ -43,7 +43,7 @@ function Cart() {
     emailjs
       .send(
         "service_uixd6y9",
-        "template_qin9rhg",
+        "template_bkancpv",
         templateParams,
         "fPilf-IxsftpSDNWV",
       )
